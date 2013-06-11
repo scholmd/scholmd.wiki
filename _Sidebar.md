@@ -1,61 +1,61 @@
-# [Markdown for Science](https://github.com/karthikram/markdown_science/wiki)
+# [Markdown for Science](wiki)
 ## Basic setup
  * [Recommended tools](wiki/Tools-to-support-your-markdown-authoring)
- * [Markdown in 3 minutes](Learn-markdown-in-3-minutes)
+ * [Markdown in 3 minutes](wiki/Learn-markdown-in-3-minutes)
 
 ----
 
 ## Markdown elements
-* [Citations](https://github.com/karthikram/markdown_science/wiki/citations)
-* [Figures and Images](https://github.com/karthikram/markdown_science/wiki/figures)
-* [Tables](https://github.com/karthikram/markdown_science/wiki/tables)
-* [Equations](https://github.com/karthikram/markdown_science/wiki/equations)
-* [Statistical results](https://github.com/karthikram/markdown_science/wiki/stats)
+* [Citations](wiki/citations)
+* [Figures and Images](wiki/figures)
+* [Tables](wiki/tables)
+* [Equations](wiki/equations)
+* [Statistical results](wiki/stats)
 
 ----
 
 ## Advanced formatting
-* [Managing styles](https://github.com/karthikram/markdown_science/wiki/styles) 
-* [Automating document generation](https://github.com/karthikram/markdown_science/wiki/Automatic-document-generation)
-* [Math](https://github.com/karthikram/markdown_science/wiki/Math)
-* [Extending Markdown](https://github.com/karthikram/markdown_science/wiki/Extending-Markdown) 
+* [Managing styles](wiki/styles) 
+* [Automating document generation](wiki/Automatic-document-generation)
+* [Math](wiki/Math)
+* [Extending Markdown](wiki/Extending-Markdown) 
 
 ----
 
 ## Examples
-* [Simple document](https://github.com/karthikram/markdown_science/wiki/simple)
-* [Syllabus](https://github.com/karthikram/markdown_science/wiki/syllabus)
-* [Manuscript](https://github.com/karthikram/markdown_science/wiki/manuscript)
+* [Simple document](wiki/simple)
+* [Syllabus](wiki/syllabus)
+* [Manuscript](wiki/manuscript)
 
 ----
 
-## [Wish List](https://github.com/karthikram/markdown_science/wiki/wish list)
+## [Wish List](wiki/wish list)
 
-* [Cover Page](https://github.com/karthikram/markdown_science/wiki/wish list#cover-page)
-* [Typography](https://github.com/karthikram/markdown_science/wiki/wish list#typography)
-* [Tables](https://github.com/karthikram/markdown_science/wiki/wish list#tables)
-* [Figures](https://github.com/karthikram/markdown_science/wiki/wish list#figures)
-* [Citations and Links](https://github.com/karthikram/markdown_science/wiki/wish list#citations-and-links)
-* [Math](https://github.com/karthikram/markdown_science/wiki/wish list#math)
-* [Comments](https://github.com/karthikram/markdown_science/wiki/wish list#comments)
-* [Versions](https://github.com/karthikram/markdown_science/wiki/wish list#versions)
-* [Line Numbers](https://github.com/karthikram/markdown_science/wiki/wish list#line-numbers)
+* [Cover Page](wiki/wish list#cover-page)
+* [Typography](wiki/wish list#typography)
+* [Tables](wiki/wish list#tables)
+* [Figures](wiki/wish list#figures)
+* [Citations and Links](wiki/wish list#citations-and-links)
+* [Math](wiki/wish list#math)
+* [Comments](wiki/wish list#comments)
+* [Versions](wiki/wish list#versions)
+* [Line Numbers](wiki/wish list#line-numbers)
 
 ----
 
-* [Real world examples](https://github.com/karthikram/markdown_science/wiki/papers_in_md)  
-* [Additional resources](https://github.com/karthikram/markdown_science/wiki/resources)
+* [Real world examples](wiki/papers_in_md)  
+* [Additional resources](wiki/resources)
 
 ----
 
 ## Workshop
-* [Ideas](https://github.com/karthikram/markdown_science/wiki/workshop)
-* [People](https://github.com/karthikram/markdown_science/wiki/people-attending)
-* [Lightning Talks](https://github.com/karthikram/markdown_science/wiki/lightning-talks)
-* [Tools and Projects](https://github.com/karthikram/markdown_science/wiki/Tools-and-projects)
-* [Use cases, barriers to adoption](https://github.com/karthikram/markdown_science/wiki/Scenarios%2C-barriers-to-adoption%2C-needs)
-* [Breakout groups](https://github.com/karthikram/markdown_science/wiki/breakout-groups)
+* [Ideas](wiki/workshop)
+* [People](wiki/people-attending)
+* [Lightning Talks](wiki/lightning-talks)
+* [Tools and Projects](wiki/Tools-and-projects)
+* [Use cases, barriers to adoption](wiki/Scenarios%2C-barriers-to-adoption%2C-needs)
+* [Breakout groups](wiki/breakout-groups)
 
 ----
 
-- [Contributors](https://github.com/karthikram/markdown_science/wiki/Contributers)
+- [Contributors](wiki/Contributers)
