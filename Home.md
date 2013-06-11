@@ -7,7 +7,7 @@
 # Workshop  
 On June 8th, Martin Fenner and Stian Haklev organized a one day workshop at the Public Library of Science HQ in San Francisco. 
 
-[More details](workshop)
+[More details](wiki/workshop)
 
 ## Downloading examples
 
