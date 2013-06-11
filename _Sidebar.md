@@ -6,56 +6,56 @@
 ----
 
 ## Markdown elements
-* [Citations](wiki/citations)
-* [Figures and Images](wiki/figures)
+* [Citations](citations)
+* [Figures and Images](figures)
 * [Tables](wiki/tables)
-* [Equations](wiki/equations)
-* [Statistical results](wiki/stats)
+* [Equations](equations)
+* [Statistical results](stats)
 
 ----
 
 ## Advanced formatting
-* [Managing styles](wiki/styles) 
-* [Automating document generation](wiki/Automatic-document-generation)
-* [Math](wiki/Math)
-* [Extending Markdown](wiki/Extending-Markdown) 
+* [Managing styles](styles) 
+* [Automating document generation](Automatic-document-generation)
+* [Math](Math)
+* [Extending Markdown](Extending-Markdown) 
 
 ----
 
 ## Examples
-* [Simple document](wiki/simple)
-* [Syllabus](wiki/syllabus)
-* [Manuscript](wiki/manuscript)
+* [Simple document](simple)
+* [Syllabus](syllabus)
+* [Manuscript](manuscript)
 
 ----
 
-## [Wish List](wiki/wish list)
+## [Wish List](wish list)
 
-* [Cover Page](wiki/wish list#cover-page)
-* [Typography](wiki/wish list#typography)
-* [Tables](wiki/wish list#tables)
-* [Figures](wiki/wish list#figures)
-* [Citations and Links](wiki/wish list#citations-and-links)
-* [Math](wiki/wish list#math)
-* [Comments](wiki/wish list#comments)
-* [Versions](wiki/wish list#versions)
-* [Line Numbers](wiki/wish list#line-numbers)
-
-----
-
-* [Real world examples](wiki/papers_in_md)  
-* [Additional resources](wiki/resources)
+* [Cover Page](wish list#cover-page)
+* [Typography](wish list#typography)
+* [Tables](wish list#tables)
+* [Figures](wish list#figures)
+* [Citations and Links](wish list#citations-and-links)
+* [Math](wish list#math)
+* [Comments](wish list#comments)
+* [Versions](wish list#versions)
+* [Line Numbers](wish list#line-numbers)
 
 ----
 
-## Workshop
-* [Ideas](wiki/workshop)
-* [People](wiki/people-attending)
-* [Lightning Talks](wiki/lightning-talks)
-* [Tools and Projects](wiki/Tools-and-projects)
-* [Use cases, barriers to adoption](wiki/Scenarios%2C-barriers-to-adoption%2C-needs)
-* [Breakout groups](wiki/breakout-groups)
+* [Real world examples](papers_in_md)  
+* [Additional resources](resources)
 
 ----
 
-- [Contributors](wiki/Contributers)
+## [Workshop](workshop)
+* [Ideas](workshop)
+* [People](people-attending)
+* [Lightning Talks](lightning-talks)
+* [Tools and Projects](Tools-and-projects)
+* [Use cases, barriers to adoption](Scenarios%2C-barriers-to-adoption%2C-needs)
+* [Breakout groups](breakout-groups)
+
+----
+
+- [Contributors](Contributers)
