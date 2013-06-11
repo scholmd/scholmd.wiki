@@ -1,6 +1,6 @@
 # Workshop "Markdown for Science"
 
-On June 8th, Martin Fenner and Stian Haklev are organizing a one day workshop at the Public Library of Science HQ in San Francisco.  Spots are limited so [register early](http://mdsci13.eventbrite.com/). 
+On June 8th, Martin Fenner and Stian Haklev organized a one day workshop at the Public Library of Science HQ in San Francisco.
 
 If you are attending, please list yourself on [[people-attending]] with a bit about yourself, and your ideas/wishes for the workshop.
 
