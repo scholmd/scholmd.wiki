@@ -1,7 +1,7 @@
 # [Markdown for Science](wiki)
 ## Basic setup
- * [Recommended tools](wiki/Tools-to-support-your-markdown-authoring)
- * [Markdown in 3 minutes](wiki/Learn-markdown-in-3-minutes)
+ * [Recommended tools](Tools-to-support-your-markdown-authoring)
+ * [Markdown in 3 minutes](Learn-markdown-in-3-minutes)
 
 ----
 
