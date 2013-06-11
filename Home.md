@@ -4,10 +4,10 @@
 
 *This repo is now a collaborative effort*. *Please contribute and add yourself to our* *[list](https://github.com/karthikram/markdown_science/wiki/contributers)*. *- Karthik Ram*
 
-# Upcoming workshop  
-On June 8th, Martin Fenner and Stian Haklev are organizng a one day workshop at the Public Library of Science HQ in San Francisco.  Spots are limited so [register early](http://mdsci13.eventbrite.com/). 
+# Workshop  
+On June 8th, Martin Fenner and Stian Haklev organized a one day workshop at the Public Library of Science HQ in San Francisco. 
 
-[More details](https://github.com/karthikram/markdown_science/wiki/workshop)
+[More details](workshop)
 
 ## Downloading examples
 
