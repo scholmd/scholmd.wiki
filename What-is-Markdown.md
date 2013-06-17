@@ -1,4 +1,4 @@
-* MD that supports the requirements of scientific texts
+* Markdown that supports the requirements of scientific texts
 * Markdown as format that glues open scientific text resources together
 * A reference implementation with documentation and tests
 * A community
