@@ -38,7 +38,7 @@ treatment of germ-cell cancer."
 * We should support internal links to tables and figures, using anchors.
 
 #### Questions
-* How do we handle citations that can't be linked to digital resources?
+* How do we handle citations that can't be linked to digital resources? Two ideas are footnotes and placeholder hyperlinks (and <a> tag without href, new in HTML5).
 
 #### Todo
 * Proof of concept tool that transform links in markdown documents into references, e.g. by pulling information from CrossRef or DataCite.
