@@ -35,7 +35,7 @@ focusing on survivorship: highlights from the third European consensus conferenc
 treatment of germ-cell cancer."
 ```
 * The transformation from markdown into a presentation format (e.g. HTML or PDF) should include link checking (see proof of concept tools below).
-* We should support in-document links to tables and figures, using anchors.
+* We should support internal links to tables and figures, using anchors.
 
 #### Questions
 * How do we handle citations that can't be linked to digital resources?
