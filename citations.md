@@ -28,6 +28,7 @@ Most of the things we currently with citations come from a time when journal art
 * Use reference-style links for documents with many citations. This makes it easier to manage the citations, e.g. when the same paper is cited more than once.
 * You can use citation keys with reference-style links, and this makes it easy to integrate with reference managers (Papers for example supports `[#key][]`).
 * Use the "title" attribute with reference-style links, using the citation title. DOIs (and often also weblinks) are not human-readable. Using the title makes citations easier to remember and prevents transcription errors (i.e. typos in DOIs or URLs):
+
     [#Beyer2013]: http://dx.doi.org/ 10.1093/annonc/mds579 "Maintaining success, reducing treatment burden, focusing on survivorship: highlights from the third European consensus conference on diagnosis and treatment of germ-cell cancer."
 
 #### Questions
