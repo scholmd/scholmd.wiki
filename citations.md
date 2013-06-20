@@ -13,13 +13,23 @@ Citation styles should be processed using Citeproc and the Citation Style Langua
 #### Questions from the audience :)
 Stian: Is there any good online collaborative citation manager that supports citekeys (defining/seeing)? 
 
-# Citation Styles
+### Citation discussion at Gobbledygook Blog
+A [blog post](http://blog.martinfenner.org/2013/06/19/citations-in-scholarly-markdown/), and a very good discussion clarified many issues around citations.
 
-# How to cite documents
-...
-# Exporting your library to a bibtex file
-...
-## Downloading styles
+#### Rethink current practices
+Most of the things we currently with citations come from a time when journal articles were printed on paper. Examples include citation styles and reference lists. Moving forward we should rethink these practices:
+
+* Citations are links. Thinking of citations as links makes the workflow much easier.
+* Citation styles should not be the concern of the author. There is no place for citation styles, or citation formatted with a particular citation style in a markdown document. 
+* Reference lists often don't make sense for digital documents. What we rather need are good inline links, plus references in a computer-readable format (e.g. bibtex). One challenge with reference lists is the synchronization between inline citations and the reference list.
+* Separate files for references create unnecessary overhead and can lead to vendor lock-in. Ideally all the required information should be stored in the markdown document. We should rather export the references from the markdown file to bibtex when transforming to HTML or other output formats (see above).
+
+#### Questions
+* How do we handle citations that can't be linked to digital resources?
+
+### Citation Styles
+
+#### Downloading styles
 This repo contains citation styles for most journals. Download a copy of the repo somewhere locally by running:
 
 ```
