@@ -19,10 +19,15 @@ A [blog post](http://blog.martinfenner.org/2013/06/19/citations-in-scholarly-mar
 #### Rethink current practices
 Most of the things we currently with citations come from a time when journal articles were printed on paper. Examples include citation styles and reference lists. Moving forward we should rethink these practices:
 
-* Citations are links. Thinking of citations as links makes the workflow much easier.
 * Citation styles should not be the concern of the author. There is no place for citation styles, or citation formatted with a particular citation style in a markdown document. 
 * Reference lists often don't make sense for digital documents. What we rather need are good inline links, plus references in a computer-readable format (e.g. bibtex). One challenge with reference lists is the synchronization between inline citations and the reference list.
 * Separate files for references create unnecessary overhead and can lead to vendor lock-in. Ideally all the required information should be stored in the markdown document. We should rather export the references from the markdown file to bibtex when transforming to HTML or other output formats (see above).
+
+#### Suggested approach
+* Citations are links. Thinking of citations as links makes the workflow much easier.
+* Use reference-style links for documents with many citations. This makes it easier to manage the citations, e.g. when the same paper is cited more than once.
+* You can use citation keys with reference-style links, and this makes it easy to integrate with reference managers (Papers for example supports `[#key][]`).
+* Use the "title" attribute with reference-style links, using the citation title. DOIs (and often also weblinks) are not human-readable. Using the title makes citations easier to remember and prevents transcription errors (i.e. typos in DOIs or URLs)
 
 #### Questions
 * How do we handle citations that can't be linked to digital resources?
