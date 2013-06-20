@@ -34,9 +34,14 @@ Most of the things we currently with citations come from a time when journal art
 focusing on survivorship: highlights from the third European consensus conference on diagnosis and 
 treatment of germ-cell cancer."`
 ```
+* The transformation from markdown into a presentation format (e.g. HTML or PDF) should include link checking (see proof of concept tools below).
 
 #### Questions
 * How do we handle citations that can't be linked to digital resources?
+
+#### Todo
+* Proof of concept tool that transform links in markdown documents into references, e.g. by pulling information from CrossRef or DataCite.
+* Proof of concept tool that extracts all links from a markdown document and generates both a bibliography and bibtex file.
 
 ### Citation Styles
 
