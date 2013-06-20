@@ -32,7 +32,7 @@ Most of the things we currently with citations come from a time when journal art
 ```
 [#Beyer2013]: http://dx.doi.org/ 10.1093/annonc/mds579 "Maintaining success, reducing treatment burden,
 focusing on survivorship: highlights from the third European consensus conference on diagnosis and 
-treatment of germ-cell cancer."`
+treatment of germ-cell cancer."
 ```
 * The transformation from markdown into a presentation format (e.g. HTML or PDF) should include link checking (see proof of concept tools below).
 
@@ -41,9 +41,18 @@ treatment of germ-cell cancer."`
 
 #### Todo
 * Proof of concept tool that transform links in markdown documents into references, e.g. by pulling information from CrossRef or DataCite.
+* Proof of concept tool to display reference information on hover in HTML documents created from markdown.
 * Proof of concept tool that extracts all links from a markdown document and generates both a bibliography and bibtex file.
+* Best practices how citation information can be stored in HTML link. Probably involves data- attributes.
 
 ### Citation Styles
+
+#### Reference Manager support for workflow above
+
+* Papers. Allows copy/paste of citekey in different formats (including MMD, Pandoc)
+* Mendeley. Copy/paste of citekey in LaTeX format. Allows custom citekeys. Can automatically sync with bibtex file.
+* Zotero. ?
+* Endnote. ?
 
 #### Downloading styles
 This repo contains citation styles for most journals. Download a copy of the repo somewhere locally by running:
