@@ -1,8 +1,7 @@
-# [Markdown for Science](.)
+# Markdown for Science
 ## Basic setup
  * [Recommended tools](Tools-to-support-your-markdown-authoring)
  * [Markdown in 3 minutes](Learn-markdown-in-3-minutes)
-
 ----
 
 ## Markdown elements
@@ -40,7 +39,7 @@
 * [Comments](wish list#comments)
 * [Versions](wish list#versions)
 * [Line Numbers](wish list#line-numbers)
-
+* [Jekyll Plugins](jekyll-plugins)
 ----
 
 * [Real world examples](papers_in_md)  
