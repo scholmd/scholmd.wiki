@@ -1,1 +1,1 @@
-stub for workshop report
+This is work in progress. Please add to the document if you attended.
