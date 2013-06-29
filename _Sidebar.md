@@ -1,6 +1,6 @@
 # Markdown for Science
 ## Basic setup
- * [Recommended tools](Tools-to-support-your-markdown-authoring)
+ * [Recommended tools](wiki/Tools-to-support-your-markdown-authoring)
  * [Markdown in 3 minutes](Learn-markdown-in-3-minutes)
 ----
 
