@@ -1,4 +1,7 @@
-## [[Markdown for Science|.]]
+### [[Home|.]]
+
+---
+
 ### Basic setup
 
 * [[Recommended tools|Tools-to-support-your-markdown-authoring]]
