@@ -4,7 +4,7 @@
  * [Markdown in 3 minutes](Learn-markdown-in-3-minutes)
 ----
 
-## Markdown elements
+Markdown elements
 * [Citations](citations)
 * [Figures and Images](figures)
 * [Tables](wiki/tables)
