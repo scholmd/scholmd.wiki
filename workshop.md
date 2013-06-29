@@ -1,8 +1,6 @@
-# Workshop "Markdown for Science"
+Martin Fenner and Stian Haklev organized a one day *Markdown for Science* workshop at the Public Library of Science HQ in San Francisco on June 8th, 2013.
 
-On June 8th, Martin Fenner and Stian Haklev organized a one day workshop at the Public Library of Science HQ in San Francisco.
-
-If you are attending, please list yourself on [[people-attending]] with a bit about yourself, and your ideas/wishes for the workshop.
+If you attended, please list yourself on [[people-attending]] with a bit about yourself, and your ideas/wishes for the workshop.
 
 Please add to these two pages:
 * [[Tools and projects]] (later we can clean this up and put some of it into [[Tools to support your markdown authoring]])
