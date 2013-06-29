@@ -33,8 +33,13 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 ## Web-based applications
 
 ### Draft
-[Draft](https://draftin.com) is a web-based markdown editor with cloud sync, image hosting and analytics.  
+[Draft](https://draftin.com) is a web-based markdown editor with cloud sync, image hosting and analytics. 
+
+### Markable 
 [Markable](http://markable.in/) is another web-based markdown editor with export and integration options.
+
+### Prose.io
+[Prose](http://prose.io) is a web-based markdown editor for Github Pages.
 
 ## Previewers
 
