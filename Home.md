@@ -12,7 +12,7 @@ On June 8th, Martin Fenner and Stian Haklev organized a one day workshop at the 
 If you have git installed, simply clone this repo and you'll have a full set of examples to work with locally. If you don't have a local git install, just hit the [`zip`](https://github.com/karthikram/markdown_science/archive/master.zip) button at the top of the main repo to download a copy.
 
 ```
-git clone git@github.com:karthikram/markdown_science.git
+git clone git@github.com:scholmd/scholmd.git
 ```
 
 ## Contributions
