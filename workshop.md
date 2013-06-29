@@ -74,7 +74,7 @@ What will it take for a critical mass of researchers to use markdown for authori
 One possible outcome of the workshop for me is that we are better off using the existing tools from LaTeX to online editors working directly with HTML5, and that markdown doesn't really fill a need.
 
 ## Workgroup: Editing Tools
-Our notes are [here](https://github.com/karthikram/markdown_science/wiki/Editing-Tools).
+Our notes are [[here|Editing-Tools]].
 
 > The point about hiding MD behind a GUI diminishing the point of using MD in the first place is well made and we'd do well to remember this as work progresses. I like the interface of a Linux app, [Gummi](http://dev.midnightcoding.org/projects/gummi), that has a split screen interface with an editor window for LaTeX on the left and a preview of the rendered PDF on the right. As you update the code in the left pane, the document is recompiled and shown on the right. This strikes the right balance for me in having readable code with instant gratification. I suspect Gummi could be adapted right now to build MD files by use of a custom build process (via rubber or similar) - we'd only be missing the highlighting for MD syntax in the editor. - Gavin Simpson ([@ucfagls](https://twitter.com/ucfagls))
 
