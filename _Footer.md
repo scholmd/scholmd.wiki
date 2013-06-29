@@ -1,1 +1,1 @@
-I started this wiki to help scientists move away from Word as their primary authoring tool to a more open, collaborative and git friendly workflow. Wiki edits most welcome and any errors or topic suggestions can be raised via [issues](issues/new).
+I started this wiki to help scientists move away from Word as their primary authoring tool to a more open, collaborative and git friendly workflow. Wiki edits most welcome and any errors or topic suggestions can be raised via [issues](/scholmd/scholmd/issues/new).
