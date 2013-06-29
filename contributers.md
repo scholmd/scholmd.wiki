@@ -1,5 +1,3 @@
-# Contributers
-
 _Please add yourself to this list if you've contributed content to this effort_
 
 * [Karthik Ram](http://inundata.org/)
