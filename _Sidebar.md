@@ -6,7 +6,7 @@
 
 ### Markdown elements
 * [[Citations|citations]]
-* [[Figures and Images | figures]]
+* [[Figures and Images|figures]]
 * [Tables](wiki/tables)
 * [Equations](equations)
 * [Statistical results](stats)
