@@ -1,15 +1,17 @@
 ## Markdown for Science
 ### Basic setup
+
  * [[Recommended tools|Tools-to-support-your-markdown-authoring]]
  * [[Markdown in 3 minutes|Learn-markdown-in-3-minutes]]
 ----
 
 ### Markdown elements
+
 * [[Citations|citations]]
 * [[Figures and Images|figures]]
-* [Tables](wiki/tables)
-* [Equations](equations)
-* [Statistical results](stats)
+* [[Tables|tables]]
+* [[Equations|equations]]
+* [[Statistical results|stats]]
 
 ----
 
