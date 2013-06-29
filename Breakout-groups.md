@@ -1,6 +1,6 @@
 Breakout groups during the workshop
-* [citations](citations)
-* [extending Markdown](Extending-Markdown)
+* [[Citations]]
+* [[Extending-Markdown]]
 * [[Editing-Tools]]
-* [Collaborative-Markdown](Collaborative-Markdown)
+* [[Collaborative-Markdown]]
 * [[Math]]
