@@ -1,5 +1,3 @@
-## Workgroup: collaborative markdown
-
 We first spoke about Markdown in general to try to have a better idea about it. The purpose of Markdown is:
 
 - provide a good HTML output;
