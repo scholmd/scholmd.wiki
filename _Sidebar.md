@@ -36,7 +36,7 @@
 
 ----
 
-### [Wish List](wish list)
+### [[Wish List|wish list]]
 
 * [[Cover Page|wish list#cover-page]]
 * [[Typography|wish list#typography]]
