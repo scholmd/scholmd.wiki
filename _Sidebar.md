@@ -1,10 +1,10 @@
-# Markdown for Science
-## Basic setup
+## Markdown for Science
+### Basic setup
  * [Recommended tools](Tools-to-support-your-markdown-authoring)
  * [Markdown in 3 minutes](Learn-markdown-in-3-minutes)
 ----
 
-##Markdown elements
+### Markdown elements
 * [Citations](citations)
 * [Figures and Images](figures)
 * [Tables](wiki/tables)
@@ -21,14 +21,14 @@
 
 ----
 
-## Examples
+### Examples
 * [Simple document](simple)
 * [Syllabus](syllabus)
 * [Manuscript](manuscript)
 
 ----
 
-## [Wish List](wish list)
+### [Wish List](wish list)
 
 * [Cover Page](wish list#cover-page)
 * [Typography](wish list#typography)
@@ -48,7 +48,7 @@
 
 ----
 
-## [Workshop](workshop)
+### Workshop
 * [Ideas](workshop)
 * [People](people-attending)
 * [Lightning Talks](lightning-talks)
