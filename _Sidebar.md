@@ -1,4 +1,4 @@
-## [[Markdown for Science|.]]
+<h2>[[Markdown for Science|.]]</h2>
 ### Basic setup
 
 * [[Recommended tools|Tools-to-support-your-markdown-authoring]]
