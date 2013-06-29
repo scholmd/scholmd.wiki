@@ -1,6 +1,6 @@
 ## Markdown for Science
 ### Basic setup
- * [Recommended tools](Tools-to-support-your-markdown-authoring)
+ * [[Tools-to-support-your-markdown-authoring|Recommended tools]]
  * [Markdown in 3 minutes](Learn-markdown-in-3-minutes)
 ----
 
@@ -13,7 +13,7 @@
 
 ----
 
-## Advanced formatting
+### Advanced formatting
 * [Managing styles](styles) 
 * [Automating document generation](Automatic-document-generation)
 * [Math](Math)
