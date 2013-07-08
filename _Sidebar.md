@@ -2,14 +2,14 @@
 
 ---
 
-### Basic setup
+**Basic setup**
 
 * [[Recommended tools|Tools-to-support-your-markdown-authoring]]
 * [[Markdown in 3 minutes|Learn-markdown-in-3-minutes]]
 
 ----
 
-### Markdown elements
+**Markdown elements**
 
 * [[Citations|citations]]
 * [[Figures and Images|figures]]
@@ -19,7 +19,7 @@
 
 ----
 
-### Advanced formatting
+**Advanced formatting**
 
 * [[Managing styles|styles]]
 * [[Automating document generation|Automatic-document-generation]]
@@ -28,7 +28,7 @@
 
 ----
 
-### Examples
+**Examples**
 
 * [[Simple document|simple]]
 * [[Syllabus|syllabus]]
@@ -36,7 +36,7 @@
 
 ----
 
-### [[Wish List|wish list]]
+**[[Wish List|wish list]]**
 
 * [[Cover Page|wish list#cover-page]]
 * [[Typography|wish list#typography]]
@@ -56,7 +56,7 @@
 
 ----
 
-### Workshop
+**Workshop**
 
 * [[Ideas|workshop]]
 * [[People|people-attending]]
