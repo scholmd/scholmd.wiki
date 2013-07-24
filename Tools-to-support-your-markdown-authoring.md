@@ -30,6 +30,10 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 [Qute](https://github.com/fbreuer/qute), is an open source, platform-independent editor for Markdown with MathJax-integrated live-preview.
 
+### Erato
+
+[Erato](http://9muses.se/erato/) is a markdown editor for Mac users, supporting Github-flavored Markdown, including YAML front matter and task lists.
+
 ## Web-based applications
 
 ### Draft
