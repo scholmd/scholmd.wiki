@@ -32,6 +32,8 @@ Mathematical formulas are out of scope of the markdown syntax. However, there ar
 
 Comments are important for multi-author documents and if reviewer feedback should be included. Comments should be linked to a particular part of a document to provide context, or attached at the end of a document for general comments. It would also be helpful to "comment out" parts of a document, e.g. to indicate parts that are incomplete and need more work. Revisions of a markdown document are best handled using a version control system such as git.
 
+Note that [CriticMarkup](http://criticmarkup.com/) defines syntax for adding notes, revisions, and comments.
+
 ## Versions
 
 ## Line Numbers
