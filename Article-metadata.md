@@ -56,7 +56,7 @@ The author information may be extended to include fields that are typically used
 - orcid: the [ORCID](http://orcid.org/) of the author. If specified, this would provide a canonical source for all the other author information. Implementing this would require querying the ORCID API.
 - affiliation: the id of the author's organization
 
-The proposal here is that the organisations are listed as separate metadata blocks, with the `id` field used to reference each author to their corresponding affiliation. When formatting the article, these could be turned into footnotes. The organization fields are:
+The proposal here is that the organizations are listed as separate metadata blocks, with the `id` field used to reference each author to their corresponding affiliation. When formatting the article, these may be turned into footnotes (depending on the journal style). The organization fields are:
 - id (required): the id of the organization
 - name: the name of the organization
 - address: a text address
@@ -81,15 +81,15 @@ Putting this together, a YAML header suitable for a manuscript now looks as foll
     given: Finlay N.
     email: finlay@dragonfly.co.nz
     tel: +64 4 385 9285
-    affiliation: dragonfly
+    affiliation: 1
   - family: Abraham
     given: Edward R.
     affiliation: dragonfly
   - family: Berkenbusch
     given: Katrin
-    affiliation: dragonfly
- organisation:
-  - id: dragonfly
+    affiliation: 1
+ organization:
+  - id: 1
     name: Dragonfly Science
     address: PO Box 27535, Wellington 6141, New Zealand
     url: http://www.dragonfly.co.nz
@@ -100,9 +100,6 @@ Putting this together, a YAML header suitable for a manuscript now looks as foll
   - bycatch
  ---
 ```
-
-
-
 
 
 
