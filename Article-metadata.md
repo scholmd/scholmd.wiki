@@ -18,7 +18,7 @@ Here is a [paper on dolphin bycatch published in PLoS](http://www.plosone.org/ar
     given: Katrin
  ---
 ```
-Note that this article needs formatting in the title, to handle the italics needed for the species name. In any typesetting of the article, these fields should be treated as markdown. This is close to the format used in the blog post, however we use the `type` field, rather than the `layout` field in the blog post, as `type` is in the CSL JSON specification.
+Note that this article needs formatting in the title, to handle the italics needed for the species name. In typesetting of the article, these fields are treated as markdown. This is close to the format used in the blog post, however we use the `type` field, rather than the `layout` field in the blog post, as `type` is in the CSL JSON specification.
 
 As this particular article has now been published, the full citation could be added to the YAML, to give a record like the one below. The CSL specification is verbose, and some of the fields read strangely (for example, we have a `container-title` field rather than a common word such as `journal`, and the publication date is  a structured list), so this gets to the point where the writeability is being lost. However, we are now able to have a single file with all the publication metadata, and the publication source. From structured data such as this, we would be able to build a publication database, as well as generate our documents.
 ```
