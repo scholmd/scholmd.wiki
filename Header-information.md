@@ -62,6 +62,13 @@ The proposal here is that the organisations are listed as separate metadata bloc
 - address: a text address
 - url: website
 
+## Abstract
+- abstract: The CSL JSON has a field for the abstract. The simple approach is to put the entire markdown for the abstract into the YAML. This has the disadvantage of bulking up metadata with multiline YAML, which may contain paragraph breaks. A suggestion is that this field specifies a section title, with the contents of that section being assumed to be the abstract. By default, this section is called 'abstract', and in this case the abstract field does not need to be specified.
+
+## Bibliography information
+- bibliography: filename of the bibliography (bibtex, yaml, or other understood formats), or else a YAML block that contains all the references.
+- csl: filename of the Citation Style Language file that is used to specify the layout of the references
+
 Putting this together, a YAML header suitable for a manuscript now looks as follows:
 ```
  ---
@@ -84,17 +91,14 @@ Putting this together, a YAML header suitable for a manuscript now looks as foll
     name: Dragonfly Science
     address: PO Box 27535, Wellington 6141, New Zealand
     url: http://www.dragonfly.co.nz
+ bibliography: dolphins.bib
+ csl: plos.csl
  keyword:
   - dolphin
   - bycatch
  ---
 ```
 
-# Abstract
-The CSL JSON has a field for the abstract. The simple approach is to put the entire markdown for the abstract into the YAML. This has the disadvantage of bulking up metadata with multiline YAML, which may contain paragraph breaks. A suggestion is that this field specifies a section title, with the contents of that section being assumed to be the abstract. By default, this section is called 'abstract', and in this case the abstract field does not need to be specified. 
-
-## Bibliography information
-The bibliography may be specified 
 
 
 
