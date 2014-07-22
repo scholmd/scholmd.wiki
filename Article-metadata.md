@@ -4,7 +4,7 @@ Papers, reports and scholarly documents need information that provides basic met
 
 The standard way of adding metadata to markdown is through a YAML metadata block at the start of the file. The core information is the title and authors, and ideally the metadata should be able to specify enough information to recreate the citation of the article or report.  The recommendation is that the accepted YAML should follow [Citation Style Language JSON schema](https://github.com/citation-style-language/schema/blob/master/csl-data.json). This covers a wide range of requirements.
 
-Taking this lead, a simple YAML header for a scholarly markdown document  might be:
+Here is a [paper on dolphin bycatch published in PLoS](http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0064438). A simple YAML header for a scholarly markdown document  might be:
 ```
  ---
  type: article
