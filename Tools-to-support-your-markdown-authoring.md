@@ -36,6 +36,10 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 ## Web-based applications
 
+### Zupadoc
+
+[Zupadoc](http://zupadoc.com) is a web-based markdown editor which exports markdown text to typeset PDFs (articles and slides are available). Integrates with Dropbox.
+
 ### Draft
 [Draft](https://draftin.com) is a web-based markdown editor with cloud sync, image hosting and analytics. 
 
