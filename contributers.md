@@ -5,3 +5,4 @@ _Please add yourself to this list if you've contributed content to this effort_
 * [Martin Fenner](http://blogs.plos.org/mfenner)
 * [Puneet Kishor](http://punkish.org)
 * [Jonathan Dugan](http://twitter.com/jmdugan)
+* [Emiliano Heyns](hhttps://github.com/ZotPlus/zotero-better-bibtex)
