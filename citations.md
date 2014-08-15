@@ -52,7 +52,7 @@ treatment of germ-cell cancer."
 
 * Papers. Allows copy/paste of citekey in different formats (including MMD, Pandoc)
 * Mendeley. Copy/paste of citekey in LaTeX format. Allows custom citekeys. Can automatically sync with bibtex file.
-* Zotero. ?
+* Zotero. Copy/paste and drag/drop using the [Better BibTeX](https://github.com/ZotPlus/zotero-better-bibtex) plugin
 * Endnote. ?
 
 #### Downloading styles
