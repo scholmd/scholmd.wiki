@@ -11,7 +11,9 @@ Reference information should be stored in an external bibtex file, which could b
 Citation styles should be processed using Citeproc and the Citation Style Language. Citation style can optionally be specified in the metadata.
 
 #### Questions from the audience :)
-Stian: Is there any good online collaborative citation manager that supports citekeys (defining/seeing)? 
+Stian: Is there any good online collaborative citation manager that supports citekeys (defining/seeing)?
+
+EmilianoHeyns: Is being worked on in [Better BibTeX](https://github.com/ZotPlus/zotero-better-bibtex).
 
 ### Citation discussion at Gobbledygook Blog
 A [blog post](http://blog.martinfenner.org/2013/06/19/citations-in-scholarly-markdown/), and a very good discussion clarified many issues around citations.
