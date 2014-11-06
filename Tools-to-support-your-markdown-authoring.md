@@ -34,6 +34,10 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 [Erato](http://9muses.se/erato/) is a markdown editor for Mac users, supporting Github-flavored Markdown, including YAML front matter and task lists.
 
+### Editorial
+
+[Editorial](omz-software.com/editorial/) is a markdown editor app for iOS users that includes inline markdown preview and is extensible with workflows.
+
 ## Web-based applications
 
 ### Zupadoc
