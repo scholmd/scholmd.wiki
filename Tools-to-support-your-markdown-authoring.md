@@ -56,6 +56,9 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 ### Prose.io
 [Prose](http://prose.io) is a web-based markdown editor for Github Pages.
 
+### Authorea  
+[Authorea](https://www.authorea.com/) is an online collaborative editor to write scientific, academic, and technical documents online and includes markdown and Latex editing. 
+
 ## Previewers
 
 ### Marked
