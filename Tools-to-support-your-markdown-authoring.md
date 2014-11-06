@@ -46,6 +46,9 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 ### Markable 
 [Markable](http://markable.in/) is another web-based markdown editor with export and integration options.
 
+### StackEdit
+[StackEdit](https://stackedit.io/editor) is another markdown editor with export and publishing options.
+
 ### Prose.io
 [Prose](http://prose.io) is a web-based markdown editor for Github Pages.
 
