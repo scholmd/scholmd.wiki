@@ -2,14 +2,14 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 ## Pandoc
 
-[Pandoc](http://johnmacfarlane.net/pandoc/) is a universal document converter. It works from the command line and you can quickly convert a document between any two formats. These include nearly all formats commonly used for scientific writing such as Word, Markdown, Latex, HTML and RTF.
+[Pandoc](http://johnmacfarlane.net/pandoc/) is a universal document converter. It works from the command line and you can quickly convert a document between any two formats. These include nearly all formats commonly used for scientific writing such as Word, Markdown, ODT, LaTeX, HTML and RTF.
 
 [Download and install pandoc](http://johnmacfarlane.net/pandoc/installing.html)
 
 ## Standalone applications
 
 ### Texts
-[Texts](http://www.texts.io) is rich editor for Markdown, with multiple export options (e.g. PDF, Microsoft Word, LaTeX, HTML, ePub).
+[Texts](http://www.texts.io) is rich editor for Markdown, with multiple export options (e.g. PDF, Microsoft Word, LaTeX, HTML, ePub) for OS X and Windows.
 
 ### ByWord
 [ByWord](http://www.bywordapp.com) is a simple text editor for OS X and iOS.
@@ -37,6 +37,10 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 ### Editorial
 
 [Editorial](omz-software.com/editorial/) is a markdown editor app for iOS users that includes inline markdown preview and is extensible with workflows.
+
+### Sublime Text
+
+[Sublime Text](http://www.sublimetext.com) is a text editor available for OS X, Windows, and Linux. There are packages for working with Markdown and Pandoc, notably [MarkdownEditing](https://packagecontrol.io/packages/MarkdownEditing) and [Pandown](https://packagecontrol.io/packages/Pandown).
 
 ## Web-based applications
 
