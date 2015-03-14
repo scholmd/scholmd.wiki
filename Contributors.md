@@ -7,3 +7,4 @@ _Please add yourself to this list if you've contributed content to this effort_
 * [Jonathan Dugan](http://twitter.com/jmdugan)
 * [Emiliano Heyns](https://github.com/ZotPlus/zotero-better-bibtex)
 * [Wayne Decatur](http://twitter.com/fomightez)
+* [Aleksandar Todorović](https://r3bl.github.io/)
