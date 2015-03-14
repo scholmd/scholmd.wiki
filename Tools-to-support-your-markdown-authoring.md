@@ -32,7 +32,7 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 ### Erato
 
-[Erato](http://9muses.se/erato/) is a markdown editor for Mac users, supporting Github-flavored Markdown, including YAML front matter and task lists.
+[Erato](http://9muses.se/erato/) is a markdown editor for Mac users, supporting GitHub Flavored Markdown, including YAML front matter and task lists.
 
 ### Editorial
 
@@ -41,6 +41,10 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 ### Sublime Text
 
 [Sublime Text](http://www.sublimetext.com) is a text editor available for OS X, Windows, and Linux. There are packages for working with Markdown and Pandoc, notably [MarkdownEditing](https://packagecontrol.io/packages/MarkdownEditing) and [Pandown](https://packagecontrol.io/packages/Pandown).
+
+### Atom
+
+[Atom](https://atom.io/) is a hackable text editor available for Linux, OS X and Windows. It is completely open source, collaboratively developed and maintained is GitHub. It supports [GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown/) out of the box.
 
 ## Web-based applications
 
