@@ -48,7 +48,11 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 ### Brackets
 
-[Brackets](http://brackets.io/) is an open source modern text editor available for Linux, OS X and Windows by Adobe. It is collaboratively developed and maintained on GitHub and has over 20,000 stargazers. Brackets supports markdown through [Markdown][http://blog.brackets.io/2013/04/23/markdown-extension-for-brackets/?lang=en] [Preview][https://github.com/gruehle/MarkdownPreview] [extension][https://brackets-registry.aboutweb.com/]. There is also a [Zotero Integration][http://baig.github.io/brackets-zotero/] extension which lets you search and add citation keys in your scholarly markdown documents from your local [Zotero][https://www.zotero.org/] library.
+[Brackets](http://brackets.io/) is an open source modern text editor available for Linux, OS X and Windows by Adobe. It is collaboratively developed and maintained on GitHub and has over 20,000 stargazers. Brackets supports markdown through
+[Markdown](http://blog.brackets.io/2013/04/23/markdown-extension-for-brackets/?lang=en)
+[Preview](https://github.com/gruehle/MarkdownPreview)
+[extension](https://brackets-registry.aboutweb.com/). There is also a 
+[Zotero Integration](http://baig.github.io/brackets-zotero/) extension which lets you search and add citation keys in your scholarly markdown documents from your local [Zotero](https://www.zotero.org/) library.
 
 ## Web-based applications
 
