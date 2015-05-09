@@ -6,6 +6,14 @@ Markdown is automatically rendered to html GitHub but can easily be parsed into 
 
 [Download and install pandoc](http://johnmacfarlane.net/pandoc/installing.html)
 
+### Pandoc Filters
+
+Pandoc supports [filters](https://github.com/jgm/pandoc/wiki/Pandoc-Filters) which can preprocess input before rendering markdown into the desired output format. Some filters that one might find useful in scholarly markdown authoring are listed.
+
+#### [Pandoc CSV2Table Filter][https://github.com/baig/pandoc-csv2table-filter]
+
+A Pandoc filter that replaces Image links having *.csv extension with markdown rendered tables.
+
 ## Standalone applications
 
 ### Texts
