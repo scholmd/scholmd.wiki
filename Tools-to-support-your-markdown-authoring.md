@@ -29,7 +29,7 @@ A Pandoc filter that replaces all image links having *.csv extension with markdo
 [MarkdownPad](http://markdownpad.com/) is a Markdown editor for Windows. Both a Free and a Pro version exist; the latter adds support for (amongst other things) GitHub Flavored Markdown and Markdown Extra (including Tables).
 
 ### MultiMarkdown Composer
-"[MultiMarkdown Composer](http://multimarkdown.com) is a text editor for Mac that is designed from the ground up around the MultiMarkdown Syntax. It is designed to make writing in MultiMarkdown (or Markdown) even easier than it already is, with automatic syntax highlighting, built in previews, easy export to any format that is supported by MultiMarkdown, and more!" [http://multimarkdown.com].
+[MultiMarkdown Composer](http://multimarkdown.com) is a text editor for Mac that is designed from the ground up around the MultiMarkdown Syntax. It is designed to make writing in MultiMarkdown (or Markdown) even easier than it already is, with automatic syntax highlighting, built in previews, easy export to any format that is supported by MultiMarkdown, and more!
 
 ### ReText
 [ReText](http://sourceforge.net/p/retext/home/ReText/) is an open-source, platform-independent editor for both Markdown and reStructuredText.
