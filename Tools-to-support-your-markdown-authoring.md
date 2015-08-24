@@ -16,6 +16,8 @@ A Pandoc filter that replaces all image links having *.csv extension with markdo
 
 ## Standalone applications
 
+### [HarooPad](http://pad.haroopress.com) is a great free Markdown editor that works on Mac, Windows, and Linux. The app is in active development with an aggressive feature set -- including footnotes, tables of contents, math markdown, GitHub-flavored and more. I highly recommend checking it out and donating a few bucks to the devs to support this great editor. 
+
 ### Texts
 [Texts](http://www.texts.io) is rich editor for Markdown, with multiple export options (e.g. PDF, Microsoft Word, LaTeX, HTML, ePub) for OS X and Windows.
 
@@ -52,7 +54,7 @@ A Pandoc filter that replaces all image links having *.csv extension with markdo
 
 ### Atom
 
-[Atom](https://atom.io/) is a hackable text editor available for Linux, OS X and Windows. It is completely open source, collaboratively developed and maintained is GitHub. It supports [GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown/) out of the box.
+[Atom](https://atom.io/) is a hackable text editor available for Linux, OS X and Windows. It is completely open source, collaboratively developed and maintained is GitHub. It supports [GitHub Flavored Markdown](https://help.github.com/articles/github-flavored-markdown/) out of the box, and has several community-contributed plugins to add markdown-specific functionality to the editor.
 
 ### Brackets
 
