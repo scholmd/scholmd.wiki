@@ -16,7 +16,8 @@ A Pandoc filter that replaces all image links having *.csv extension with markdo
 
 ## Standalone applications
 
-### [HarooPad](http://pad.haroopress.com) is a great free Markdown editor that works on Mac, Windows, and Linux. The app is in active development with an aggressive feature set -- including footnotes, tables of contents, math markdown, GitHub-flavored and more. I highly recommend checking it out and donating a few bucks to the devs to support this great editor. 
+### [HarooPad](http://pad.haroopress.com) 
+HarooPad is a great free Markdown editor that works on Mac, Windows, and Linux. The app is in active development with an aggressive feature set -- including footnotes, tables of contents, math markdown, GitHub-flavored and more. The devs also maintain a UserEcho account where you can suggest and vote on features for future development. I highly recommend checking it out and donating a few bucks to the devs to support this great editor. 
 
 ### Texts
 [Texts](http://www.texts.io) is rich editor for Markdown, with multiple export options (e.g. PDF, Microsoft Word, LaTeX, HTML, ePub) for OS X and Windows.
