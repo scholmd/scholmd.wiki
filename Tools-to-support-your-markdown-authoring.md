@@ -37,6 +37,9 @@ A Pandoc filter that replaces all image links having *.csv extension with markdo
 ### ReText
 [ReText](http://sourceforge.net/p/retext/home/ReText/) is an open-source, platform-independent editor for both Markdown and reStructuredText.
 
+### Remarkable
+[Remarkable](http://remarkableapp.github.io/) is an open-source, platform-independent (currently shipped for Linux and Windows) markdown editor with multiple features, including: code detection and highlighting, multiple and custom css styles, html&pdf exporting, and much more.
+
 ### Qute
 
 [Qute](https://github.com/fbreuer/qute), is an open source, platform-independent editor for Markdown with MathJax-integrated live-preview.
@@ -73,6 +76,9 @@ A Pandoc filter that replaces all image links having *.csv extension with markdo
 
 ### Draft
 [Draft](https://draftin.com) is a web-based markdown editor with cloud sync, image hosting and analytics. 
+
+### Dillinger
+"[Dillinger](http://dillinger.io/) is a cloud-enabled, mobile-ready, offline-storage, AngularJS powered HTML5 Markdown editor."
 
 ### Markable 
 [Markable](http://markable.in/) is another web-based markdown editor with export and integration options.
