@@ -35,7 +35,7 @@ A Pandoc filter that replaces all image links having *.csv extension with markdo
 [MultiMarkdown Composer](http://multimarkdown.com) is a text editor for Mac that is designed from the ground up around the MultiMarkdown Syntax. It is designed to make writing in MultiMarkdown (or Markdown) even easier than it already is, with automatic syntax highlighting, built in previews, easy export to any format that is supported by MultiMarkdown, and more!
 
 ### ReText
-[ReText](http://sourceforge.net/p/retext/home/ReText/) is an open-source, platform-independent editor for both Markdown and reStructuredText.
+[ReText](https://github.com/retext-project/retext) is an open-source, platform-independent editor for both Markdown and reStructuredText.
 
 ### Remarkable
 [Remarkable](http://remarkableapp.github.io/) is an open-source, platform-independent (currently shipped for Linux and Windows) markdown editor with multiple features, including: code detection and highlighting, multiple and custom css styles, html&pdf exporting, and much more.
