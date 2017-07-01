@@ -68,6 +68,9 @@ A Pandoc filter that replaces all image links having *.csv extension with markdo
 [extension](https://brackets-registry.aboutweb.com/). There is also a 
 [Zotero Integration](http://baig.github.io/brackets-zotero/) extension which lets you search and add citation keys in your scholarly markdown documents from your local [Zotero](https://www.zotero.org/) library.
 
+### Typora
+[Typora](https://typora.io/) is *a truly minimal markdown editor* available for Linux, Windows and OS X. Typora supports themes, [GFM](https://github.github.com/gfm/) code fences and many other amazing features. And it's WYSIWYG. Though it's still in beta, it's worth a try. 
+
 ## Web-based applications
 
 ### Zupadoc
