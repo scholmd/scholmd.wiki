@@ -2,7 +2,7 @@
 
 If you prefer to use an editor that does not integrate writing and compiling, you can easily automate the process using [Pandoc](http://pandoc.org) and [GNU Make](https://www.gnu.org/software/make/). Make, which was developed as an efficient aid for compiling software, provides an elegant solution for converting Markdown documents to other formats as well.
 
-Make reads "recipes" from a file called _Makefile_. The format is simple, for example:
+Make reads "recipes" from a file called _Makefile_. The file should be located in the working directory. The format is simple, for example:
 
     document.pdf: document.markdown
     	pandoc -o document.pdf document.markdown
