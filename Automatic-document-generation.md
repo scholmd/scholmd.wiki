@@ -23,7 +23,7 @@ You can add more recipes to the Makefile to accomodate different output formats,
     document.html: document.markdown
     	pandoc -o document.html document.markdown
 
-To create HTML version of your document, you would need to specify the target:
+To create the HTML version of your document, you would need to specify the target:
 
     $ make document.html
 
